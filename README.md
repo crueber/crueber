@@ -12,6 +12,8 @@ All of the software presented here is [open sourced](https://opensource.org/), [
 
 #### Stand alone apps
 
+- [Metis](https://github.com/crueber/metis) - Metis is coming soon! It isn't released yet, but it's coming....<br />
+  What is it? A local-first, offline-first personal knowledge management and collaborative workspaces that can be hosted. 
 - [Cuisle](https://crueber.github.io/cuisle/) - The pulse of your Jira boards, synced locally, specifically for use on daily sync meetings.
   <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
 - [The Agentic Apple](https://crueber.github.io/the-agentic-apple/) - It's like [agent-meters](https://github.com/crueber/omarchy-plugin-agent-meters) but for a Mac. 
