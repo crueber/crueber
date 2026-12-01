@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
     { idx: "01", label: "SaaS SMS Launch", detail: "Bi-directional SMS & +20% engagement", value: "+$3M Rev" },
     { idx: "02", label: "Remote Delivery", detail: "Team productivity after going remote", value: "+50%" },
     { idx: "03", label: "Engineering Scale & Security", detail: "3 global teams · SRE · ISO-27002", value: "13–23 Eng" },
-    { idx: "04", label: "Credentials & Tenure", detail: "WGU · CompTIA · 3× CIW · FCC N0ZSY", value: "20+ Yrs" }
+    { idx: "04", label: "Credentials & Tenure", detail: "WGU · 5 Certifications", value: "20+ Yrs" }
   ],
 
   projects: [

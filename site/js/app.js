@@ -118,4 +118,21 @@
   });
 
   applyFilter("all");
+
+  const emailTriggers = document.querySelectorAll("[data-email-reveal]");
+  let emailRevealed = false;
+  function revealEmail(e) {
+    if (emailRevealed) return;
+    e.preventDefault();
+    emailRevealed = true;
+    const addr = [99, 114, 117, 101, 98, 101, 114, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109]
+      .map(c => String.fromCharCode(c))
+      .join("");
+    emailTriggers.forEach(node => {
+      node.textContent = addr;
+      node.href = "mailto:" + addr;
+      node.removeAttribute("data-email-reveal");
+    });
+  }
+  emailTriggers.forEach(node => node.addEventListener("click", revealEmail));
 })();
