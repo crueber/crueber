@@ -125,7 +125,7 @@ window.PORTFOLIO_DATA = {
 
   career: [
     {
-      when: "Jan 2022 – Present",
+      when: "2022 – Present",
       org: "Enterprise B2B SaaS",
       title: "Director of Engineering",
       callouts: [
@@ -138,7 +138,7 @@ window.PORTFOLIO_DATA = {
       summary: "Drove bi-directional SMS launch, directed global engineering plus internal BI & AWS data warehouse teams, led strategic LLM adoption, and standardized on-call reliability and security practices."
     },
     {
-      when: "Oct 2019 – Apr 2022",
+      when: "2019 – 2022",
       org: "Fortune 100 Retail & eCommerce",
       title: "Senior Engineering Manager",
       callouts: [
@@ -149,7 +149,7 @@ window.PORTFOLIO_DATA = {
       summary: "Scaled pricing & offers engineering teams, instituted agile delivery predictability, and guided architecture across Java, Node, React, Redux, AWS, OpenShift, Jenkins, and Docker."
     },
     {
-      when: "Jan 2019 – Oct 2019",
+      when: "2019",
       org: "Healthcare FinTech",
       title: "Principal Engineering Lead",
       callouts: [
@@ -160,7 +160,7 @@ window.PORTFOLIO_DATA = {
       summary: "Architected serverless microservices (Lambda, API Gateway, S3, DynamoDB) and enforced engineering conventions for a 30-person migration spanning Java, Node.js, MySQL, and DB2."
     },
     {
-      when: "Aug 2017 – Jan 2019",
+      when: "2017 – 2019",
       org: "Blockchain & Web3",
       title: "Principal Engineering Lead",
       callouts: [
@@ -171,7 +171,7 @@ window.PORTFOLIO_DATA = {
       summary: "Built a scalable big-data Ethereum analytics pipeline (Parity/Geth, Cassandra, AWS) and pioneered transparent blockchain auditing software."
     },
     {
-      when: "Nov 2014 – Aug 2017",
+      when: "2014 – 2017",
       org: "EdTech & Assessment",
       title: "Principal Engineering Lead",
       callouts: [
