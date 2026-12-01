@@ -12,10 +12,12 @@ All of the software presented here is [open sourced](https://opensource.org/), [
 
 #### Stand alone apps
 
-- [Metis](https://github.com/crueber/metis) - Metis is coming soon! It isn't released yet, but it's coming....<br />
-  What is it? A local-first, offline-first personal knowledge management and collaborative workspaces that can be hosted. 
+- [Cuimhne](https://crueber.github.io/cuimhne/) - Local-first, encrypted Signal chat history viewer, search engine, and archiver.
+  <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
 - [Cuisle](https://crueber.github.io/cuisle/) - The pulse of your Jira boards, synced locally, specifically for use on daily sync meetings.
   <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
+- [Metis](https://github.com/crueber/metis) - Metis is coming soon! It isn't released yet, but it's coming....<br />
+  What is it? A local-first, offline-first personal knowledge management and collaborative workspaces that can be hosted. 
 - [The Agentic Apple](https://crueber.github.io/the-agentic-apple/) - It's like [agent-meters](https://github.com/crueber/omarchy-plugin-agent-meters) but for a Mac. 
   <img src="https://skillicons.dev/icons?i=apple" height="18" />
 - [coldstorage](https://github.com/crueber/coldstorage) - terminal dashboard for all your local git repositories; Inspired by [drydock](https://github.com/yetidevworks/drydock).
