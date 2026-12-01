@@ -1,6 +1,6 @@
 window.PORTFOLIO_DATA = {
   rack: [
-    { idx: "01", label: "Decisiv SMS Launch", detail: "Bi-directional SMS & +20% engagement", value: "+$3M Rev" },
+    { idx: "01", label: "SaaS SMS Launch", detail: "Bi-directional SMS & +20% engagement", value: "+$3M Rev" },
     { idx: "02", label: "Remote Delivery", detail: "Team productivity after going remote", value: "+50%" },
     { idx: "03", label: "Engineering Scale & Security", detail: "3 global teams · SRE · ISO-27002", value: "13–23 Eng" },
     { idx: "04", label: "Credentials & Tenure", detail: "WGU · CompTIA · 3× CIW · FCC N0ZSY", value: "20+ Yrs" }
@@ -126,7 +126,7 @@ window.PORTFOLIO_DATA = {
   career: [
     {
       when: "Jan 2022 – Present",
-      org: "Decisiv, Inc.",
+      org: "Enterprise B2B SaaS",
       title: "Director of Engineering",
       callouts: [
         { text: "+$3M New Revenue (Yr 1)", highlight: true },
@@ -139,7 +139,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       when: "Oct 2019 – Apr 2022",
-      org: "Best Buy",
+      org: "Fortune 100 Retail & eCommerce",
       title: "Senior Engineering Manager",
       callouts: [
         { text: "+2% Avg Revenue / AB Feature", highlight: true },
@@ -150,7 +150,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       when: "Jan 2019 – Oct 2019",
-      org: "Further",
+      org: "Healthcare FinTech",
       title: "Principal Engineering Lead",
       callouts: [
         { text: "30-Dev DC Migration", highlight: true },
@@ -161,7 +161,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       when: "Aug 2017 – Jan 2019",
-      org: "ConsenSys",
+      org: "Blockchain & Web3",
       title: "Principal Engineering Lead",
       callouts: [
         { text: "Real-Time ETH Pipeline", highlight: true },
@@ -172,7 +172,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       when: "Nov 2014 – Aug 2017",
-      org: "DRC & TIES",
+      org: "EdTech & Assessment",
       title: "Principal Engineering Lead",
       callouts: [
         { text: "On-Prem DCs Retired", highlight: true },
@@ -183,14 +183,14 @@ window.PORTFOLIO_DATA = {
     },
     {
       when: "2004 – 2015",
-      org: "Citadel & Consulting",
+      org: "Founder & Consulting",
       title: "Founder, Product Engineer & Consultant",
       callouts: [
         { text: "11+ Yrs Consulting", highlight: true },
-        { text: "Founded Citadel Software" },
+        { text: "Founded Software Studio" },
         { text: "GIS & Virtual Deal Rooms" }
       ],
-      summary: "Built GIS parcel apps and virtual M&A deal rooms at Citadel Software; shipped Ruby/XP and Java enterprise systems for Novu, Bluewater, Best Buy (2011), Merrill Datasite, Thomson Reuters, ECMC, McKesson, and Food Truck Finder."
+      summary: "Built GIS parcel apps and virtual M&A deal rooms; delivered Ruby/XP and Java enterprise systems across healthcare, finance, retail, legal, education, and SaaS clients."
     }
   ],
 
