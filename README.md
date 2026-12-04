@@ -1,3 +1,5 @@
+<img align="right" width="300" alt="github 2026 stats" src="https://github.com/user-attachments/assets/23fd3717-1ac1-4e71-bbc9-5699ac0ae2fd" />
+
 All of the software presented here is [open sourced](https://opensource.org/), [MIT licensed](https://opensource.org/license/mit), [privacy-forward](https://privacc.org/), and **<ins>free as in freedom</ins>**, forever.
 
 ### 👨‍💻 My Software:
