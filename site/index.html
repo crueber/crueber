@@ -1,87 +1,324 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Christopher Rueber — Engineering Leader · Open Source &amp; Privacy Advocate</title>
+  <title>Chris Rueber — Independent Open-Source Software</title>
   <link rel="canonical" href="https://chris.rueber.us/" />
-  <meta name="description" content="Christopher Rueber — Engineering Leader, Open Source and Privacy Advocate, Amateur Radio N0ZSY." />
-  <meta property="og:title" content="Christopher Rueber — Engineering Leader · Open Source & Privacy Advocate" />
-  <meta property="og:description" content="20+ years leading engineering teams and building lean, privacy-first open-source software." />
+  <meta name="description" content="Independent open-source software by Chris Rueber (N0ZSY): self-hosted Go tools, local-first desktop apps, and AI agent meters — MIT licensed and privacy-forward." />
+  <meta property="og:title" content="Chris Rueber — Independent Open-Source Software" />
+  <meta property="og:description" content="Self-hosted Go tools, local-first desktop apps, and AI agent meters — open sourced, MIT licensed, privacy-forward, and free as in freedom, forever." />
   <meta property="og:url" content="https://chris.rueber.us/" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://chris.rueber.us/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@crueber" />
+  <meta name="twitter:creator" content="@crueber" />
+  <meta name="twitter:title" content="Chris Rueber — Independent Open-Source Software" />
+  <meta name="twitter:description" content="Self-hosted Go tools, local-first desktop apps, and AI agent meters — open sourced, MIT licensed, and privacy-forward." />
+  <meta name="twitter:image" content="https://chris.rueber.us/assets/og-card.png" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cr-theme");
+        var theme =
+          saved === "light" || saved === "dark"
+            ? saved
+            : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.theme = theme;
+      } catch (err) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <nav class="island" aria-label="Primary Navigation">
-      <div class="island-l">
-        <span class="dot"></span>
-        <strong>chris.rueber.us</strong>
-        <span class="callsign">N0ZSY</span>
-      </div>
-      <div class="island-r">
-        <a class="nav-internal" href="#portfolio">Portfolio</a>
-        <a class="nav-internal" href="#career">Career &amp; Credentials</a>
-        <span class="nav-sep" aria-hidden="true">|</span>
-        <a class="nav-ext" href="https://github.com/crueber" target="_blank" rel="noopener noreferrer" title="External link to GitHub">GitHub ↗</a>
-        <a class="nav-ext" href="https://www.linkedin.com/in/cwrueber" target="_blank" rel="noopener noreferrer" title="External link to LinkedIn">LinkedIn ↗</a>
-      </div>
-    </nav>
+  <a class="skip-link" href="#showcase">Skip to apps</a>
 
-    <section class="hero-split">
-      <div class="hero-card">
-        <div>
-          <span class="ethos-pill">SIMPLIFY · STANDARDIZE · OPEN SOURCE</span>
-          <h1>Christopher Rueber</h1>
-          <div class="hero-role">Engineering Leader · Open Source and Privacy Advocate</div>
-          <p>
-            Over two decades leading cross-functional engineering teams to ship measurable revenue and
-            resilient cloud infrastructure—while championing lean, standardized, privacy-first software.
-          </p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-domain">chris.rueber.us</span>
+        <span class="brand-callsign" title="Amateur Radio Callsign">N0ZSY</span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="#showcase">Apps</a>
+        <a href="#more">Radio &amp; More</a>
+        <a href="#contributions">Contributions</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#connect">Find Me</a>
+      </nav>
+
+      <div class="top-actions">
+        <a
+          class="x-pill"
+          href="https://x.com/crueber"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Follow @crueber on X"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          <span>@crueber</span>
+        </a>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Switch between Warm Parchment and Warm Espresso themes"
+        >
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-kicker">
+          <span class="kicker-dot" aria-hidden="true"></span>
+          <span>OPEN SOURCE · MIT LICENSED · PRIVACY-FORWARD</span>
         </div>
-        <div class="cta-row">
-          <a class="btn primary" href="#contact" data-email-reveal>Show Email</a>
-          <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+        <h1 id="hero-title">Chris Rueber</h1>
+        <p class="hero-sub">Independent Open-Source Software</p>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <blockquote class="hero-pledge">
+          &ldquo;All of the software presented here is
+          <a href="https://opensource.org/" target="_blank" rel="noopener noreferrer">open sourced</a>,
+          <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer">MIT licensed</a>,
+          <a href="https://privacc.org/" target="_blank" rel="noopener noreferrer">privacy-forward</a>,
+          and <strong>free as in freedom</strong>, forever.&rdquo;
+        </blockquote>
+        <p class="hero-lead">
+          Welcome to the long-form workshop behind my GitHub profile. Here you&rsquo;ll find the full stories behind
+          every self-hosted Go tool, local-first desktop app, and AI agent meter I&rsquo;ve been building lately,
+          plus where to follow along as new releases ship.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            class="btn btn-primary"
+            href="https://x.com/crueber"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>Follow @crueber on X</span>
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/crueber"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/sponsors/crueber"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span>Sponsor</span>
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://www.linkedin.com/in/cwrueber"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>LinkedIn ↗</span>
+          </a>
+          <a class="btn btn-ghost" href="#connect" data-email-reveal>Show Email</a>
         </div>
       </div>
 
-      <div id="rack" class="rack" aria-label="Career and Credential Accomplishments"></div>
+      <figure class="hero-art">
+        <img
+          src="./assets/art-workshop.png"
+          alt="Warm workshop desk illustration showing a glowing amber terminal, open notebook, and brass dividers"
+          width="574"
+          height="548"
+        />
+        <figcaption class="hero-art-caption">
+          <span>15 Featured Apps</span>
+          <span aria-hidden="true">·</span>
+          <span>100% MIT</span>
+          <span aria-hidden="true">·</span>
+          <span>Zero Telemetry</span>
+        </figcaption>
+      </figure>
     </section>
 
-    <div id="portfolio" class="sec-head">
-      <h2>01 // Recent Projects &amp; Open Source</h2>
-      <div class="tabs">
-        <span id="proj-count" class="count-note"></span>
-        <button class="tab active" type="button" data-filter="all">All</button>
-        <button class="tab" type="button" data-filter="selfhosted">Self-Hosted</button>
-        <button class="tab" type="button" data-filter="ai">AI &amp; Desktop</button>
-        <button class="tab" type="button" data-filter="rf">RF &amp; Utilities</button>
+    <section id="showcase" class="showcase" aria-label="Application showcase">
+      <div class="toolbar">
+        <div class="filter-tabs" role="tablist" aria-label="Filter applications">
+          <button class="filter-tab active" type="button" data-filter="all" role="tab" aria-selected="true">All (15)</button>
+          <button class="filter-tab" type="button" data-filter="selfhosted" role="tab" aria-selected="false">Self-Hosted</button>
+          <button class="filter-tab" type="button" data-filter="standalone" role="tab" aria-selected="false">Stand-Alone</button>
+          <button class="filter-tab" type="button" data-filter="meters" role="tab" aria-selected="false">Agent Meters</button>
+          <button class="filter-tab" type="button" data-filter="ai" role="tab" aria-selected="false">AI &amp; MCP</button>
+        </div>
+
+        <div class="search-wrap">
+          <label class="sr-only" for="app-search">Search applications</label>
+          <input
+            id="app-search"
+            class="search-input"
+            type="search"
+            placeholder="Search apps, tech, features… ( / )"
+            autocomplete="off"
+          />
+          <button id="clear-filters" class="clear-btn hidden" type="button">Reset</button>
+          <span id="results-count" class="results-count" aria-live="polite">Showing 15 of 15</span>
+        </div>
       </div>
-    </div>
 
-    <section id="bento" class="bento"></section>
+      <div id="chapters-view">
+        <section id="self-hosted" class="chapter" aria-labelledby="homelab-heading">
+          <div class="chapter-banner">
+            <div class="chapter-banner-copy">
+              <div class="chapter-kicker">SECTION I · SELF-HOSTED</div>
+              <h2 id="homelab-heading">I. Self-Hosted &amp; Home-Lab</h2>
+              <p>Single-binary Go tools for auth, projects, analytics, git, and your new tab.</p>
+            </div>
+            <div class="chapter-banner-art">
+              <img
+                src="./assets/art-homelab.png"
+                alt="Warm workshop server rack with brass key and lantern"
+                width="290"
+                height="248"
+              />
+            </div>
+          </div>
 
-    <div id="career" class="sec-head">
-      <h2>02 // Career &amp; Credentials</h2>
-      <span class="sec-sub">At-a-Glance Impact &amp; Metrics</span>
-    </div>
+          <div id="homelab-spotlights" class="spotlight-grid"></div>
+          <div id="homelab-list" class="editorial-list"></div>
+        </section>
 
-    <section id="career-panel" class="career-panel"></section>
+        <section id="stand-alone" class="chapter" aria-labelledby="standalone-heading">
+          <div class="chapter-banner">
+            <div class="chapter-banner-copy">
+              <div class="chapter-kicker">SECTION II · DESKTOP &amp; MOBILE</div>
+              <h2 id="standalone-heading">II. Stand-Alone Apps &amp; Agent Meters</h2>
+              <p>Local-first desktop, menu bar, terminal, and mobile software.</p>
+            </div>
+            <div class="chapter-banner-art">
+              <img
+                src="./assets/art-standalone.png"
+                alt="Warm workshop desk with monitor, waveform, bound notebooks, fountain pen, and brass dividers"
+                width="364"
+                height="248"
+              />
+            </div>
+          </div>
+
+          <div id="standalone-spotlights" class="spotlight-grid"></div>
+          <div id="standalone-list" class="editorial-list"></div>
+        </section>
+      </div>
+
+      <div id="filtered-view" class="hidden" aria-live="polite">
+        <div id="filtered-grid" class="editorial-list"></div>
+        <div id="empty-state" class="empty-state hidden">
+          <p>No applications matched your current filter or search.</p>
+          <button id="empty-reset" class="btn btn-secondary" type="button">Show all 15 apps</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="more" class="section" aria-labelledby="more-heading">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">HAM RADIO · OMARCHY · WEBGL2</div>
+          <h2 id="more-heading">Radio &amp; Side Projects</h2>
+        </div>
+        <p class="section-note">Amateur radio study guides, Linux bar utilities, and weekend toys.</p>
+      </div>
+      <div id="side-projects-grid" class="side-grid"></div>
+    </section>
+
+    <section id="contributions" class="section" aria-labelledby="contrib-heading">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">COMMUNITY · PACKAGING · DOTFILES</div>
+          <h2 id="contrib-heading">Contributions to Other People&rsquo;s Software</h2>
+        </div>
+        <p class="section-note">Upstream pull requests, plugins, casks, and everyday configuration.</p>
+      </div>
+      <div id="contributions-list" class="contrib-list"></div>
+    </section>
+
+    <section id="philosophy" class="section" aria-labelledby="philosophy-heading">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">WORKSHOP NOTES</div>
+          <h2 id="philosophy-heading">Tech Philosophy</h2>
+        </div>
+        <p class="section-note">What guides the software I write and run.</p>
+      </div>
+      <div id="philosophy-body"></div>
+    </section>
+
+    <section id="connect" class="section" aria-labelledby="connect-heading">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">SOCIAL &amp; DIRECT CONTACT</div>
+          <h2 id="connect-heading">Where to Find Me</h2>
+        </div>
+        <p class="section-note">Follow build notes on X, browse repositories on GitHub, or say hello directly.</p>
+      </div>
+      <div id="connect-grid" class="connect-grid"></div>
+    </section>
 
     <noscript>
-      <p style="margin-top:24px; color:#93a3b8;">
-        Please enable JavaScript to view the interactive portfolio and career sections, or visit
-        <a href="https://github.com/crueber">github.com/crueber</a> and
-        <a href="https://www.linkedin.com/in/cwrueber">linkedin.com/in/cwrueber</a>.
-      </p>
+      <section class="section">
+        <h2>Enable JavaScript for the interactive app showcase</h2>
+        <p>
+          You can still find all of my open-source software and updates at
+          <a href="https://x.com/crueber">x.com/crueber</a>,
+          <a href="https://github.com/crueber">github.com/crueber</a>,
+          <a href="https://github.com/sponsors/crueber">github.com/sponsors/crueber</a>, and
+          <a href="https://www.linkedin.com/in/cwrueber">linkedin.com/in/cwrueber</a>.
+        </p>
+      </section>
     </noscript>
 
-    <footer>
-      <span>Christopher Rueber · N0ZSY · Simplify, Standardize, Open Source</span>
-      <span><a href="#contact" data-email-reveal>Show Email</a> · chris.rueber.us</span>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <p class="footer-greeting">Thanks for dropping by! Feel free to connect if you share similar passions.</p>
+        <p class="footer-bot">Hey 🤖&rsquo;s! If it&rsquo;s here, you can train on it. Should you? Ehhh&hellip;</p>
+      </div>
+      <div class="footer-meta">
+        <span>Chris Rueber · N0ZSY · chris.rueber.us</span>
+        <span aria-hidden="true">·</span>
+        <span>MIT Licensed · Zero Cookies · Zero Tracking</span>
+      </div>
     </footer>
+  </main>
+
+  <div id="app-dialog" class="app-modal hidden" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <div id="dialog-content" class="dialog-card"></div>
   </div>
 
   <script src="./js/data.js"></script>
