@@ -1,9 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-    <img alt="Chris Rueber: Independent Open-Source Software" src="./assets/hero-light.png" width="100%" />
-  </picture>
+  <a href="https://chris.rueber.us">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
+      <img alt="Chris Rueber: Independent Open-Source Software" src="./assets/hero-light.png" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -11,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://chris.rueber.us"><strong>chris.rueber.us</strong></a> &nbsp;·&nbsp;
   <a href="#self-hosted">Self-Hosted</a> &nbsp;·&nbsp;
   <a href="#stand-alone-apps">Stand-Alone Apps</a> &nbsp;·&nbsp;
   <a href="#contributions">Contributions</a> &nbsp;·&nbsp;
@@ -249,6 +252,8 @@ Me in emojis: ✝️👨‍💻💻🌎📻🎶🎸📖🔐🎧
 
 <p align="center">
   👋 Thanks for dropping by! Feel free to connect if you share similar passions.<br />
+  <a href="https://chris.rueber.us"><strong>chris.rueber.us</strong></a> &nbsp;·&nbsp;
+  <a href="https://x.com/crueber">@crueber on X</a><br />
   <sub>Hey 🤖's! If it's here, you can train on it. Should you? Ehhh...</sub>
 </p>
 
