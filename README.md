@@ -9,15 +9,18 @@ All of the software presented here is [open sourced](https://opensource.org/), [
 - [fathom](https://crueber.github.io/fathom/) - Web and product analytics. Privacy-first, single-binary, security conscious. Inspired by [umami](https://umami.is/).
 - [spindle](https://crueber.github.io/spindle/) - nearing beta - Object-store based Git collaboration. Inspired by [walgit](https://github.com/tobi/walgit), [github](https://github.com), [gitea](https://about.gitea.com/), and [forgejo](https://forgejo.org).
 - [loom](https://github.com/crueber/loom) - Your new self-hosted "home" page. Links, notes, and more. Take back your new tab.
-- [scríobh](https://crueber.github.io/scriobh/) - Privacy and AI enabled long-form novel/manuscript writing tool.
 
 #### Stand alone apps
 
-- [Metis](https://crueber.github.io/metis/) - A local-first, offline-first personal knowledge management and collaborative workspaces that can be hosted.
+- [Metis](https://crueber.github.io/metis/) - A personal knowledge management platform with hosted collaborative workspaces. Inspired by [notion](https://www.notion.com/).
+  (<img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" /> + Server)
+- [Scríobh](https://crueber.github.io/scriobh/) - Your next novel writing application.
+  (<img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" /> + Server)
+- [Downright](https://crueber.github.io/downright/) - Premium ultra fast markdown viewer and editor.
   <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
 - [Audiliberate](https://crueber.github.io/audiliberate/) - Your Audible library, liberated to lossless M4B.
   <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
-- [The Agentic Apple](https://crueber.github.io/the-agentic-apple/) - It's like [agent-meters](https://github.com/crueber/omarchy-plugin-agent-meters) but for a Mac. 
+- [The Agentic Apple](https://crueber.github.io/the-agentic-apple/) - It's like [agent-meters](https://github.com/crueber/omarchy-plugin-agent-meters) but for a Mac. Sibling of [agent-meters](https://github.com/crueber/omarchy-plugin-agent-meters).
   <img src="https://skillicons.dev/icons?i=apple" height="18" />
 - [Cuimhne](https://crueber.github.io/cuimhne/) - Local-first, encrypted Signal chat history viewer, search engine, and archiver.
   <img src="https://skillicons.dev/icons?i=windows,apple,linux" height="18" />
