@@ -473,10 +473,6 @@
     const card = el("article", "theme-card");
     card.id = "theme-" + theme.id;
 
-    const hairline = el("div", "theme-hairline");
-    hairline.style.background =
-      "linear-gradient(90deg, " + theme.borderGradient[0] + ", " + theme.borderGradient[1] + ")";
-
     const frame = el("div", "theme-frame");
     const socialBtn = el("button", "theme-social-btn");
     socialBtn.type = "button";
@@ -580,7 +576,7 @@
     foot.append(links, btnGroup);
 
     body.append(head, tagline, summary, paletteBar, installBox, chips, foot);
-    card.append(hairline, frame, body);
+    card.append(frame, body);
     return card;
   }
 

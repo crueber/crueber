@@ -235,7 +235,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-omarchy-themes-dark.png" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/card-omarchy-themes-light.png" />
-      <img alt="Omarchy Themes Gallery — 8 painted 4K themes, 35 scenes, silent intros, seamless loops &amp; AAA palettes at chris.rueber.us/themes" src="./assets/card-omarchy-themes-light.png" width="100%" />
+      <img alt="Omarchy Themes Gallery — painted 4K worlds, silent intros, seamless loops &amp; AAA palettes at chris.rueber.us/themes" src="./assets/card-omarchy-themes-light.png" width="100%" />
     </picture>
   </a>
 </p>
