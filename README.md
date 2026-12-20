@@ -249,7 +249,8 @@
     <a href="https://chris.rueber.us/themes/#biblical-arc">Biblical Arc</a> &nbsp;·&nbsp;
     <a href="https://chris.rueber.us/themes/#medieval-exploration">Medieval Exploration</a> &nbsp;·&nbsp;
     <a href="https://chris.rueber.us/themes/#christian-contrast">Christian Contrast</a> &nbsp;·&nbsp;
-    <a href="https://chris.rueber.us/themes/#cozy-christian">Cozy Christian</a>
+    <a href="https://chris.rueber.us/themes/#cozy-christian">Cozy Christian</a><br />
+    Also on the <a href="https://themes.omarchy.org/artists/crueber"><strong>Omarchy Theme Registry ↗</strong></a>
   </sub>
 </p>
 
