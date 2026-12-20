@@ -16,6 +16,7 @@
   <a href="https://chris.rueber.us"><strong>chris.rueber.us</strong></a> &nbsp;·&nbsp;
   <a href="#self-hosted">Self-Hosted</a> &nbsp;·&nbsp;
   <a href="#stand-alone-apps">Stand-Alone Apps</a> &nbsp;·&nbsp;
+  <a href="https://chris.rueber.us/themes/">Omarchy Themes</a> &nbsp;·&nbsp;
   <a href="#contributions">Contributions</a> &nbsp;·&nbsp;
   <a href="#philosophy">Philosophy</a>
 </p>
@@ -225,6 +226,32 @@
     </tr>
   </tbody>
 </table>
+
+<br />
+
+<a name="omarchy-themes"></a>
+<p align="center">
+  <a href="https://chris.rueber.us/themes/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-omarchy-themes-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-omarchy-themes-light.png" />
+      <img alt="Omarchy Themes Gallery — 8 painted 4K themes, 35 scenes, silent intros, seamless loops &amp; AAA palettes at chris.rueber.us/themes" src="./assets/card-omarchy-themes-light.png" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://chris.rueber.us/themes/#advent">Advent</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#american-heartland">American Heartland</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#celtic-scriptorium">Celtic Scriptorium</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#middle-earth">Middle-earth</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#biblical-arc">Biblical Arc</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#medieval-exploration">Medieval Exploration</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#christian-contrast">Christian Contrast</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#cozy-christian">Cozy Christian</a>
+  </sub>
+</p>
 
 ---
 

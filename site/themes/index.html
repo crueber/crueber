@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omarchy Themes — Chris Rueber</title>
+  <link rel="canonical" href="https://chris.rueber.us/themes/" />
+  <meta name="description" content="8 animated 4K Omarchy Linux themes by Chris Rueber: 35 native 4K painted scenes, silent lighting-reveal intros, seamless ambient loops, and WCAG AAA terminal palettes." />
+  <meta property="og:title" content="Omarchy Themes — Chris Rueber" />
+  <meta property="og:description" content="8 animated 4K Omarchy Linux themes with 35 painted scenes, silent intros, seamless loops, and contrast-verified terminal palettes." />
+  <meta property="og:url" content="https://chris.rueber.us/themes/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://chris.rueber.us/assets/og-themes.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@crueber" />
+  <meta name="twitter:creator" content="@crueber" />
+  <meta name="twitter:title" content="Omarchy Themes — Chris Rueber" />
+  <meta name="twitter:description" content="8 animated 4K Omarchy Linux themes with 35 painted scenes, silent intros, seamless loops, and AAA palettes." />
+  <meta name="twitter:image" content="https://chris.rueber.us/assets/og-themes.png" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cr-theme");
+        var theme =
+          saved === "light" || saved === "dark"
+            ? saved
+            : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.theme = theme;
+      } catch (err) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/themes.css" />
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to themes</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-domain">chris.rueber.us</span>
+        <span class="brand-callsign" title="Amateur Radio Callsign">N0ZSY</span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="../#showcase">Apps</a>
+        <a class="nav-active" href="./" aria-current="page">Omarchy Themes</a>
+        <a href="../#more">Radio &amp; More</a>
+        <a href="../#contributions">Contributions</a>
+        <a href="../#philosophy">Philosophy</a>
+        <a href="../#connect">Find Me</a>
+      </nav>
+
+      <div class="top-actions">
+        <a
+          class="x-pill"
+          href="https://x.com/crueber"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Follow @crueber on X"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          <span>@crueber</span>
+        </a>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Switch between Warm Parchment and Warm Espresso themes"
+        >
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page">
+    <section class="hero" aria-labelledby="themes-hero-title">
+      <div class="hero-copy">
+        <div class="hero-kicker">
+          <span class="kicker-dot" aria-hidden="true"></span>
+          <span>OMARCHY LINUX · 4K ANIMATED THEMES · MIT LICENSED</span>
+        </div>
+        <h1 id="themes-hero-title">Omarchy Themes</h1>
+        <p class="hero-sub">Painted 4K Worlds &amp; Contrast-Verified Palettes</p>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-lead">
+          A collection of dark animated themes I built for Omarchy Linux — each pairing original 4K painted scenes,
+          silent lighting-reveal intros, mathematically seamless ambient loops, and WCAG AAA terminal palettes.
+          Click any social card to explore individual scenes, play motion previews, or test its live terminal colors.
+        </p>
+
+        <div class="themes-hero-stats" aria-label="Collection summary">
+          <div class="stat-tile">
+            <span class="stat-num">8</span>
+            <span class="stat-label">Themes</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">35</span>
+            <span class="stat-label">4K Scenes</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">20</span>
+            <span class="stat-label">Silent Intros</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-num">15</span>
+            <span class="stat-label">Seamless Loops</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">Browse All 8 Themes ↓</a>
+          <a class="btn btn-secondary" href="../">← Back to Workshop</a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/crueber?tab=repositories&q=omarchy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Repos ↗
+          </a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <img
+          src="../assets/themes/art-themes-mosaic.webp"
+          alt="Mosaic of painted 4K scenes from all eight Omarchy themes including Bag End, Promise in the Scroll, Cliffside Scriptorium, Independence Chamber, Burning Bush, Cloister Sunbeam, Four Rivers of Eden, and Vinland Drift"
+          width="640"
+          height="560"
+        />
+        <figcaption class="hero-art-caption">
+          <span>13.4:1–16.0:1 AAA Contrast</span>
+          <span aria-hidden="true">·</span>
+          <span>100% MIT</span>
+          <span aria-hidden="true">·</span>
+          <span>One-Command Install</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="gallery" class="showcase" aria-label="Omarchy themes gallery">
+      <div class="toolbar">
+        <div class="filter-tabs" role="tablist" aria-label="Filter Omarchy themes">
+          <button class="filter-tab active" type="button" data-filter="all" role="tab" aria-selected="true">All (8)</button>
+          <button class="filter-tab" type="button" data-filter="biblical" role="tab" aria-selected="false">Biblical &amp; Faith (4)</button>
+          <button class="filter-tab" type="button" data-filter="heritage" role="tab" aria-selected="false">Historical &amp; Heritage (3)</button>
+          <button class="filter-tab" type="button" data-filter="fantasy" role="tab" aria-selected="false">Fantasy (1)</button>
+          <button class="filter-tab" type="button" data-filter="loops" role="tab" aria-selected="false">Seamless Loops</button>
+          <button class="filter-tab" type="button" data-filter="intros" role="tab" aria-selected="false">Silent Intros</button>
+        </div>
+
+        <div class="search-wrap">
+          <label class="sr-only" for="theme-search">Search themes</label>
+          <input
+            id="theme-search"
+            class="search-input"
+            type="search"
+            placeholder="Search themes, scenes, scripture… ( / )"
+            autocomplete="off"
+          />
+          <button id="clear-filters" class="clear-btn hidden" type="button">Reset</button>
+          <span id="results-count" class="results-count" aria-live="polite">Showing 8 of 8</span>
+        </div>
+      </div>
+
+      <div id="themes-grid" class="themes-grid"></div>
+
+      <div id="themes-empty" class="empty-state hidden">
+        <p>No Omarchy themes matched your current filter or search.</p>
+        <button id="themes-empty-reset" class="btn btn-secondary" type="button">Show all 8 themes</button>
+      </div>
+    </section>
+
+    <section id="craft" class="section" aria-labelledby="craft-heading">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">SHARED CRAFT · HOW TO INSTALL</div>
+          <h2 id="craft-heading">Built for All-Day Coding on Omarchy</h2>
+        </div>
+        <p class="section-note">Every pack drops cleanly into Omarchy&rsquo;s built-in theme switcher.</p>
+      </div>
+
+      <div class="phil-pillars">
+        <article class="pillar-card">
+          <h3>Native 4K Painted Worlds</h3>
+          <p>
+            Every wallpaper is composed at 3840&times;2160 with deliberate quiet margins for desktop bars and windows,
+            paired with silent lighting-reveal intros or mathematically seamless ambient video loops.
+          </p>
+        </article>
+        <article class="pillar-card">
+          <h3>WCAG AAA Mineral Palettes</h3>
+          <p>
+            Each <code>colors.toml</code> is hand-tuned from the paintings&rsquo; pigments and verified between 13.4:1 and
+            16.0:1 foreground contrast, complete with matched Hyprland active border gradients.
+          </p>
+        </article>
+        <article class="pillar-card">
+          <h3>One-Command Install</h3>
+          <p>
+            Click <strong>Copy</strong> on any card to grab both <code>omarchy theme install</code> and
+            <code>omarchy theme set</code>, or open a theme&rsquo;s live 4K gallery to watch every motion clip in full.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <noscript>
+      <section class="section">
+        <h2>Enable JavaScript for the interactive theme gallery</h2>
+        <p>
+          You can browse all eight Omarchy themes directly on GitHub:
+          <a href="https://github.com/crueber/omarchy-advent-theme">Advent</a>,
+          <a href="https://github.com/crueber/omarchy-american-heartland-theme">American Heartland</a>,
+          <a href="https://github.com/crueber/omarchy-celtic-scriptorium-theme">Celtic Scriptorium</a>,
+          <a href="https://github.com/crueber/omarchy-middle-earth-theme">Middle-earth</a>,
+          <a href="https://github.com/crueber/omarchy-biblical-arc-themes">Biblical Arc</a>,
+          <a href="https://github.com/crueber/omarchy-medieval-exploration-theme">Medieval Exploration</a>,
+          <a href="https://github.com/crueber/omarchy-christian-contrast-themes">Christian Contrast</a>, and
+          <a href="https://github.com/crueber/omarchy-cozy-christian-themes">Cozy Christian</a>.
+        </p>
+      </section>
+    </noscript>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <p class="footer-greeting">
+          Part of the <a href="../">chris.rueber.us</a> independent open-source workshop.
+        </p>
+        <p class="footer-bot">Hey 🤖&rsquo;s! If it&rsquo;s here, you can train on it. Should you? Ehhh&hellip;</p>
+      </div>
+      <div class="footer-meta">
+        <span>Chris Rueber · N0ZSY · chris.rueber.us/themes</span>
+        <span aria-hidden="true">·</span>
+        <span>MIT Licensed · Zero Cookies · Zero Tracking</span>
+      </div>
+    </footer>
+  </main>
+
+  <div id="theme-dialog" class="app-modal hidden" role="dialog" aria-modal="true" aria-labelledby="theme-dialog-title">
+    <div id="theme-dialog-content" class="dialog-card theme-dialog-card"></div>
+  </div>
+
+  <script src="../js/themes-data.js"></script>
+  <script src="../js/themes-app.js"></script>
+</body>
+</html>
