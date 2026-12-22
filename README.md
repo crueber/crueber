@@ -242,6 +242,9 @@
 
 <p align="center">
   <sub>
+    <a href="https://chris.rueber.us/themes/#medieval-paintings">Medieval Paintings</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#poe">Edgar Allan Poe</a> &nbsp;·&nbsp;
+    <a href="https://chris.rueber.us/themes/#greek-literary">Greek Literary</a> &nbsp;·&nbsp;
     <a href="https://chris.rueber.us/themes/#advent">Advent</a> &nbsp;·&nbsp;
     <a href="https://chris.rueber.us/themes/#american-heartland">American Heartland</a> &nbsp;·&nbsp;
     <a href="https://chris.rueber.us/themes/#celtic-scriptorium">Celtic Scriptorium</a> &nbsp;·&nbsp;

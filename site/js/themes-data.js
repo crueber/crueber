@@ -1,12 +1,257 @@
 window.OMARCHY_THEMES_DATA = {
   summary: {
-    themeCount: 8,
-    sceneCount: 35,
-    introCount: 20,
-    loopCount: 15
+    themeCount: 11,
+    sceneCount: 52,
+    introCount: 29,
+    loopCount: 23
   },
 
   themes: [
+    {
+      id: "medieval-paintings",
+      repo: "omarchy-medieval-paintings-theme",
+      name: "Medieval Paintings",
+      setName: "Medieval Paintings",
+      category: "heritage",
+      categoryLabel: "Historical & Heritage",
+      cats: ["heritage", "intros", "loops"],
+      contrast: "15.1:1 AAA",
+      borderNote: "Burnished 24k gold leaf to cinnabar vermilion",
+      borderGradient: ["#e6bc5c", "#df6956"],
+      tagline: "Four native 4K illuminated manuscript marginalia & bestiary folios on Black Hours obsidian vellum.",
+      summary:
+        "Inspired by 13th–14th century European bestiaries and marginalia — pairing two seamless 4K ambient loops and two candlelit 4K intros with a high-contrast mineral pigment palette on obsidian-dyed vellum.",
+      topics: ["4K", "Animated", "Medieval", "Bestiary", "2 Intros", "2 Loops"],
+      stats: { scenes: 4, intros: 2, loops: 2 },
+      socialCard: "../assets/themes/medieval-paintings-social.webp",
+      heroScene: "../assets/themes/medieval-paintings-scene.webp",
+      gallery: "https://crueber.github.io/omarchy-medieval-paintings-theme/",
+      github: "https://github.com/crueber/omarchy-medieval-paintings-theme",
+      rawBase: "https://raw.githubusercontent.com/crueber/omarchy-medieval-paintings-theme/main/",
+      palette: {
+        background: "#131215",
+        dark_background: "#0e0d10",
+        lighter_background: "#201e23",
+        selection: "#2f261e",
+        foreground: "#efe6d4",
+        muted: "#857d73",
+        accent: "#e6bc5c",
+        red: "#df6956",
+        orange: "#e38c4c",
+        yellow: "#e6bc5c",
+        green: "#78ba74",
+        cyan: "#5cb898",
+        blue: "#6ea2d8",
+        magenta: "#c682b4",
+        hyprland_active_border: "rgba(e6bc5cff) rgba(df6956ff) 45deg",
+        hyprland_inactive_border: "rgba(443d39cc)"
+      },
+      scenes: [
+        {
+          title: "The Indignant Owl Mobbed by Songbirds",
+          ref: "English Bestiary (Nycticorax)",
+          kind: "loop",
+          image: "backgrounds/1-indignant-owl-songbirds.webp",
+          video: "screenshots/web/1-indignant-owl-songbirds.mp4"
+        },
+        {
+          title: "The Aspidochelone & Bizarre Medieval Fish",
+          ref: "Harley Bestiary (Physiologus)",
+          kind: "loop",
+          image: "backgrounds/2-aspidochelone-weird-fish.webp",
+          video: "screenshots/web/2-aspidochelone-weird-fish.mp4"
+        },
+        {
+          title: "The Heraldic Lion & Apothecary Monkey",
+          ref: "Black Hours Satire",
+          kind: "intro",
+          image: "backgrounds/3-lion-apothecary-monkey.webp",
+          video: "screenshots/web/3-lion-apothecary-monkey.mp4"
+        },
+        {
+          title: "The Council of Uncanny Medieval Cats",
+          ref: "Peterborough & Luttrell Marginalia",
+          kind: "intro",
+          image: "backgrounds/4-council-weird-cats.webp",
+          video: "screenshots/web/4-council-weird-cats.mp4"
+        }
+      ]
+    },
+    {
+      id: "poe",
+      repo: "omarchy-poe-themes",
+      name: "Edgar Allan Poe Themes",
+      setName: "Poe Themes",
+      category: "literary",
+      categoryLabel: "Literary & Gothic",
+      cats: ["literary", "intros", "loops"],
+      contrast: "14.6:1 AAA",
+      borderNote: "Candlelit amber to oxblood crimson",
+      borderGradient: ["#dfa452", "#b54a58"],
+      tagline: "Seven native 4K Gothic oil & mezzotint scenes from the tales and poetry of Edgar Allan Poe.",
+      summary:
+        "From The Raven's moonlit chamber and the House of Usher to the Masque of the Red Death, Pit and the Pendulum, Cask of Amontillado, Tell-Tale Heart, and Annabel Lee — paired with an obsidian, amber, and oxblood palette.",
+      topics: ["4K", "Gothic", "Literature", "3 Intros", "4 Loops"],
+      stats: { scenes: 7, intros: 3, loops: 4 },
+      socialCard: "../assets/themes/poe-social.webp",
+      heroScene: "../assets/themes/poe-scene.webp",
+      gallery: "https://crueber.github.io/omarchy-poe-themes/",
+      github: "https://github.com/crueber/omarchy-poe-themes",
+      rawBase: "https://raw.githubusercontent.com/crueber/omarchy-poe-themes/main/",
+      palette: {
+        background: "#121116",
+        dark_background: "#0d0c10",
+        lighter_background: "#1e1c24",
+        selection: "#3d2a35",
+        foreground: "#ebe2d3",
+        muted: "#8d8696",
+        accent: "#dfa452",
+        red: "#d96b75",
+        orange: "#df9257",
+        yellow: "#e5be6d",
+        green: "#8fb384",
+        cyan: "#7eb0b8",
+        blue: "#85a6cc",
+        magenta: "#bd8eb5",
+        hyprland_active_border: "rgba(dfa452ff) rgba(b54a58ff) 45deg",
+        hyprland_inactive_border: "rgba(3d3646cc)"
+      },
+      scenes: [
+        {
+          title: "The Raven",
+          ref: "The Raven (1845)",
+          kind: "intro",
+          image: "backgrounds/1-the-raven.webp",
+          video: "screenshots/web/1-the-raven.mp4"
+        },
+        {
+          title: "The Fall of the House of Usher",
+          ref: "House of Usher (1839)",
+          kind: "intro",
+          image: "backgrounds/2-house-of-usher.webp",
+          video: "screenshots/web/2-house-of-usher.mp4"
+        },
+        {
+          title: "The Masque of the Red Death",
+          ref: "Masque of the Red Death (1842)",
+          kind: "loop",
+          image: "backgrounds/3-masque-of-red-death.webp",
+          video: "screenshots/web/3-masque-of-red-death.mp4"
+        },
+        {
+          title: "The Pit and the Pendulum",
+          ref: "Pit and the Pendulum (1842)",
+          kind: "loop",
+          image: "backgrounds/4-pit-and-pendulum.webp",
+          video: "screenshots/web/4-pit-and-pendulum.mp4"
+        },
+        {
+          title: "The Cask of Amontillado",
+          ref: "Cask of Amontillado (1846)",
+          kind: "loop",
+          image: "backgrounds/5-cask-of-amontillado.webp",
+          video: "screenshots/web/5-cask-of-amontillado.mp4"
+        },
+        {
+          title: "The Tell-Tale Heart",
+          ref: "The Tell-Tale Heart (1843)",
+          kind: "intro",
+          image: "backgrounds/6-tell-tale-heart.webp",
+          video: "screenshots/web/6-tell-tale-heart.mp4"
+        },
+        {
+          title: "Annabel Lee",
+          ref: "Annabel Lee (1849)",
+          kind: "loop",
+          image: "backgrounds/7-annabel-lee.webp",
+          video: "screenshots/web/7-annabel-lee.mp4"
+        }
+      ]
+    },
+    {
+      id: "greek-literary",
+      repo: "omarchy-greek-literary-themes",
+      name: "Greek Literary Themes",
+      setName: "Greek Literary Themes",
+      category: "literary",
+      categoryLabel: "Literary & Gothic",
+      cats: ["literary", "intros", "loops"],
+      contrast: "14.6:1 AAA",
+      borderNote: "Fleece gold to Aegean sea teal",
+      borderGradient: ["#e8ba5c", "#6bb6b8"],
+      tagline: "Six native 4K oil-painting scenes from Homer, Sappho, Delphi, Knossos, and Alexandria.",
+      summary:
+        "Nocturnal Aegean calm meets warm oil-lamp marble — six animated scenes spanning the Watchfires Before Troy, Penelope's Loom, Sappho's Terrace, the Oracle at Delphi, Ariadne's Thread, and the Library of Alexandria.",
+      topics: ["4K", "Classical", "Literature", "4 Intros", "2 Loops"],
+      stats: { scenes: 6, intros: 4, loops: 2 },
+      socialCard: "../assets/themes/greek-literary-social.webp",
+      heroScene: "../assets/themes/greek-literary-scene.webp",
+      gallery: "https://crueber.github.io/omarchy-greek-literary-themes/",
+      github: "https://github.com/crueber/omarchy-greek-literary-themes",
+      rawBase: "https://raw.githubusercontent.com/crueber/omarchy-greek-literary-themes/main/",
+      palette: {
+        background: "#12151c",
+        dark_background: "#0d1016",
+        lighter_background: "#1b202b",
+        selection: "#253746",
+        foreground: "#efe5d2",
+        muted: "#6e7685",
+        accent: "#e8ba5c",
+        red: "#df7660",
+        orange: "#e49b56",
+        yellow: "#e8ba5c",
+        green: "#84b87c",
+        cyan: "#6bb6b8",
+        blue: "#7da5d8",
+        magenta: "#b590df",
+        hyprland_active_border: "rgb(e8ba5c) rgb(6bb6b8) 45deg",
+        hyprland_inactive_border: "rgb(2a3242)"
+      },
+      scenes: [
+        {
+          title: "Watchfires Before Troy",
+          ref: "Homer, Iliad (Book IX)",
+          kind: "loop",
+          image: "backgrounds/1-watchfires-before-troy.webp",
+          video: "screenshots/web/1-watchfires-before-troy.mp4"
+        },
+        {
+          title: "Penelope's Loom by Night",
+          ref: "Homer, Odyssey (Book II)",
+          kind: "intro",
+          image: "backgrounds/2-penelopes-loom.webp",
+          video: "screenshots/web/2-penelopes-loom.mp4"
+        },
+        {
+          title: "Sappho's Terrace on Lesbos",
+          ref: "Sappho, Fragment 168B",
+          kind: "intro",
+          image: "backgrounds/3-sapphos-terrace.webp",
+          video: "screenshots/web/3-sapphos-terrace.mp4"
+        },
+        {
+          title: "The Oracle at Delphi",
+          ref: "Sophocles, Oedipus Tyrannus",
+          kind: "loop",
+          image: "backgrounds/4-oracle-at-delphi.webp",
+          video: "screenshots/web/4-oracle-at-delphi.mp4"
+        },
+        {
+          title: "Ariadne's Thread in the Labyrinth",
+          ref: "Plutarch, Life of Theseus",
+          kind: "intro",
+          image: "backgrounds/5-ariadnes-thread.webp",
+          video: "screenshots/web/5-ariadnes-thread.mp4"
+        },
+        {
+          title: "The Library of Alexandria",
+          ref: "Callimachus, The Mouseion",
+          kind: "intro",
+          image: "backgrounds/6-library-of-alexandria.webp",
+          video: "screenshots/web/6-library-of-alexandria.mp4"
+        }
+      ]
+    },
     {
       id: "advent",
       repo: "omarchy-advent-theme",
